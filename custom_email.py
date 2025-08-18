@@ -7,7 +7,7 @@ from email import encoders
 # Email account credentials
 sender_email = "nathan.jiang.spam@gmail.com"
 receiver_email = "nathan.jiang.spam@gmail.com"
-password = "jrjt hxme krry pmfg"  # For Gmail, use an App Password
+password = "APP PASSWORD"  # For Gmail, use an App Password
 
 def send_email(
     sender: str,
