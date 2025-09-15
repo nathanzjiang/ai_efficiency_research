@@ -31,9 +31,9 @@ def problem_set(model):
     # for i in range(10000):
     #     print(random.random())
 
-    sampling_params = SamplingParams(temperature=0.6, top_p=0.95, max_tokens=32768)
+    sampling_params = SamplingParams(temperature=0.6, top_p=0.95, max_tokens=32768, repetition_penalty=1.1)
     
-    llm = LLM(model.name, gpu_memory_utilization=0.8)
+    llm = LLM(model.name, gpu_memory_utilization=0.8, tensor_parallel_size=8)
 
     for names, questions, batch_num in batch_questions(problems_df, batch_size=15):
         tracker = EmissionsTracker(
